@@ -4,8 +4,8 @@ class I18nGates < Formula
 
   desc "Catch broken translations before your users do"
   homepage "https://github.com/bakissalabs/i18n-gates"
-  url "https://files.pythonhosted.org/packages/6a/b3/603937826a442c4b66fe662750d603f274952812d0428152bf044c6fc2c6/i18n_gates-1.0.1.tar.gz"
-  sha256 "890b70865d359176b1162a69e18f63421ff0148ff87ee6b16f42c6eeeb09d8fa"
+  url "https://files.pythonhosted.org/packages/3a/44/b8e8918f1ce1310b481d6c980c4e0a4587aee9ead95827dc18df6a56ef66/i18n_gates-1.1.0.tar.gz"
+  sha256 "185ecbe569a3d02ad52299c24688a48ab7c1a77cc91fa1239e366e55cf5eb15a"
   license "MIT"
 
   depends_on "python@3.13"
